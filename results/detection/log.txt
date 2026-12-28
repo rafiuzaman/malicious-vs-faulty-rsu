@@ -1,0 +1,238 @@
+2026-12-22 22:07:51 stages ['within']; windows 103776 (main 96876, mixed 6900); simulations 1113; traces 27; malicious share 0.115
+2026-12-22 22:07:58   fold 0 LR (all): {'C': 10} val PR-AUC 0.810
+2026-12-22 22:10:11   fold 0 RF (MANET): {'max_depth': None, 'min_samples_leaf': 5} val PR-AUC 0.529
+2026-12-22 22:11:25   fold 0 XGB (MANET): {'max_depth': 4, 'learning_rate': 0.1} val PR-AUC 0.522
+2026-12-22 22:11:48   fold 0 MLP (MANET): {'hidden_layer_sizes': (128, 64), 'alpha': 0.001} val PR-AUC 0.550
+2026-12-22 22:14:01   fold 0 RF (all): {'max_depth': None, 'min_samples_leaf': 5} val PR-AUC 0.890
+2026-12-22 22:15:56   fold 0 XGB (all): {'max_depth': 6, 'learning_rate': 0.05} val PR-AUC 0.899
+2026-12-22 22:16:40   fold 0 MLP (all): {'hidden_layer_sizes': (64,), 'alpha': 0.0001} val PR-AUC 0.893
+2026-12-22 22:17:01 within fold 0 done
+2026-12-22 22:17:09   fold 1 LR (all): {'C': 10} val PR-AUC 0.776
+2026-12-22 22:18:35   fold 1 RF (MANET): {'max_depth': 12, 'min_samples_leaf': 1} val PR-AUC 0.524
+2026-12-22 22:19:27   fold 1 XGB (MANET): {'max_depth': 4, 'learning_rate': 0.05} val PR-AUC 0.532
+2026-12-22 22:19:51   fold 1 MLP (MANET): {'hidden_layer_sizes': (64,), 'alpha': 0.001} val PR-AUC 0.533
+2026-12-22 22:22:12   fold 1 RF (all): {'max_depth': None, 'min_samples_leaf': 5} val PR-AUC 0.867
+2026-12-22 22:24:23   fold 1 XGB (all): {'max_depth': 6, 'learning_rate': 0.05} val PR-AUC 0.877
+2026-12-22 22:25:12   fold 1 MLP (all): {'hidden_layer_sizes': (64,), 'alpha': 0.0001} val PR-AUC 0.871
+2026-12-22 22:25:37 within fold 1 done
+2026-12-22 22:25:47   fold 2 LR (all): {'C': 10} val PR-AUC 0.805
+2026-12-22 22:27:23   fold 2 RF (MANET): {'max_depth': None, 'min_samples_leaf': 1} val PR-AUC 0.531
+2026-12-22 22:28:52   fold 2 XGB (MANET): {'max_depth': 6, 'learning_rate': 0.05} val PR-AUC 0.533
+2026-12-22 22:29:21   fold 2 MLP (MANET): {'hidden_layer_sizes': (64,), 'alpha': 0.001} val PR-AUC 0.543
+2026-12-22 22:31:58   fold 2 RF (all): {'max_depth': None, 'min_samples_leaf': 1} val PR-AUC 0.893
+2026-12-22 22:34:26   fold 2 XGB (all): {'max_depth': 6, 'learning_rate': 0.05} val PR-AUC 0.900
+2026-12-22 22:35:16   fold 2 MLP (all): {'hidden_layer_sizes': (128, 64), 'alpha': 0.0001} val PR-AUC 0.891
+2026-12-22 22:36:08 within fold 2 done
+2026-12-22 22:36:19   fold 3 LR (all): {'C': 10} val PR-AUC 0.748
+2026-12-22 22:38:05   fold 3 RF (MANET): {'max_depth': 12, 'min_samples_leaf': 1} val PR-AUC 0.516
+2026-12-22 22:39:09   fold 3 XGB (MANET): {'max_depth': 4, 'learning_rate': 0.05} val PR-AUC 0.525
+2026-12-22 22:39:49   fold 3 MLP (MANET): {'hidden_layer_sizes': (64,), 'alpha': 0.0001} val PR-AUC 0.536
+2026-12-22 22:42:23   fold 3 RF (all): {'max_depth': None, 'min_samples_leaf': 5} val PR-AUC 0.866
+2026-12-22 22:44:36   fold 3 XGB (all): {'max_depth': 6, 'learning_rate': 0.05} val PR-AUC 0.869
+2026-12-22 22:45:23   fold 3 MLP (all): {'hidden_layer_sizes': (128, 64), 'alpha': 0.0001} val PR-AUC 0.850
+2026-12-22 22:46:04 within fold 3 done
+2026-12-22 22:46:14   fold 4 LR (all): {'C': 10} val PR-AUC 0.769
+2026-12-22 22:48:01   fold 4 RF (MANET): {'max_depth': 12, 'min_samples_leaf': 1} val PR-AUC 0.520
+2026-12-22 22:49:07   fold 4 XGB (MANET): {'max_depth': 4, 'learning_rate': 0.05} val PR-AUC 0.520
+2026-12-22 22:49:45   fold 4 MLP (MANET): {'hidden_layer_sizes': (64,), 'alpha': 0.0001} val PR-AUC 0.515
+2026-12-22 22:52:30   fold 4 RF (all): {'max_depth': None, 'min_samples_leaf': 5} val PR-AUC 0.869
+2026-12-22 22:54:41   fold 4 XGB (all): {'max_depth': 6, 'learning_rate': 0.05} val PR-AUC 0.879
+2026-12-22 22:55:25   fold 4 MLP (all): {'hidden_layer_sizes': (128, 64), 'alpha': 0.001} val PR-AUC 0.867
+2026-12-22 22:56:09 within fold 4 done
+2026-12-22 22:56:19   fold 5 LR (all): {'C': 10} val PR-AUC 0.817
+2026-12-22 22:58:14   fold 5 RF (MANET): {'max_depth': 12, 'min_samples_leaf': 1} val PR-AUC 0.529
+2026-12-22 22:59:19   fold 5 XGB (MANET): {'max_depth': 4, 'learning_rate': 0.05} val PR-AUC 0.539
+2026-12-22 22:59:52   fold 5 MLP (MANET): {'hidden_layer_sizes': (64,), 'alpha': 0.001} val PR-AUC 0.544
+2026-12-22 23:02:25   fold 5 RF (all): {'max_depth': None, 'min_samples_leaf': 5} val PR-AUC 0.896
+2026-12-22 23:04:42   fold 5 XGB (all): {'max_depth': 6, 'learning_rate': 0.05} val PR-AUC 0.908
+2026-12-22 23:05:33   fold 5 MLP (all): {'hidden_layer_sizes': (64,), 'alpha': 0.0001} val PR-AUC 0.897
+2026-12-22 23:05:57 within fold 5 done
+2026-12-22 23:06:06   fold 6 LR (all): {'C': 10} val PR-AUC 0.809
+2026-12-22 23:07:51   fold 6 RF (MANET): {'max_depth': 12, 'min_samples_leaf': 1} val PR-AUC 0.554
+2026-12-22 23:08:56   fold 6 XGB (MANET): {'max_depth': 4, 'learning_rate': 0.05} val PR-AUC 0.558
+2026-12-22 23:09:33   fold 6 MLP (MANET): {'hidden_layer_sizes': (128, 64), 'alpha': 0.0001} val PR-AUC 0.557
+2026-12-22 23:12:16   fold 6 RF (all): {'max_depth': None, 'min_samples_leaf': 1} val PR-AUC 0.892
+2026-12-22 23:14:44   fold 6 XGB (all): {'max_depth': 6, 'learning_rate': 0.05} val PR-AUC 0.897
+2026-12-22 23:15:34   fold 6 MLP (all): {'hidden_layer_sizes': (128, 64), 'alpha': 0.0001} val PR-AUC 0.887
+2026-12-22 23:16:08 within fold 6 done
+2026-12-22 23:16:18   fold 7 LR (all): {'C': 10} val PR-AUC 0.813
+2026-12-22 23:18:05   fold 7 RF (MANET): {'max_depth': 12, 'min_samples_leaf': 1} val PR-AUC 0.542
+2026-12-22 23:19:06   fold 7 XGB (MANET): {'max_depth': 4, 'learning_rate': 0.05} val PR-AUC 0.550
+2026-12-22 23:19:38   fold 7 MLP (MANET): {'hidden_layer_sizes': (64,), 'alpha': 0.001} val PR-AUC 0.560
+2026-12-22 23:22:26   fold 7 RF (all): {'max_depth': None, 'min_samples_leaf': 1} val PR-AUC 0.880
+2026-12-22 23:24:52   fold 7 XGB (all): {'max_depth': 6, 'learning_rate': 0.05} val PR-AUC 0.886
+2026-12-22 23:25:50   fold 7 MLP (all): {'hidden_layer_sizes': (128, 64), 'alpha': 0.0001} val PR-AUC 0.885
+2026-12-22 23:26:34 within fold 7 done
+2026-12-22 23:26:43   fold 8 LR (all): {'C': 10} val PR-AUC 0.778
+2026-12-22 23:28:34   fold 8 RF (MANET): {'max_depth': 12, 'min_samples_leaf': 1} val PR-AUC 0.500
+2026-12-22 23:29:30   fold 8 XGB (MANET): {'max_depth': 4, 'learning_rate': 0.05} val PR-AUC 0.497
+2026-12-22 23:30:03   fold 8 MLP (MANET): {'hidden_layer_sizes': (64,), 'alpha': 0.0001} val PR-AUC 0.484
+2026-12-22 23:32:47   fold 8 RF (all): {'max_depth': None, 'min_samples_leaf': 1} val PR-AUC 0.862
+2026-12-22 23:35:13   fold 8 XGB (all): {'max_depth': 6, 'learning_rate': 0.05} val PR-AUC 0.874
+2026-12-22 23:36:03   fold 8 MLP (all): {'hidden_layer_sizes': (64,), 'alpha': 0.001} val PR-AUC 0.853
+2026-12-22 23:36:33 within fold 8 done
+2026-12-22 23:36:33 STAGES DONE within
+2026-12-22 23:37:12 stages ['shifts', 'transfer', 'unseen', 'ablation', 'taskb', 'plain']; windows 103776 (main 96876, mixed 6900); simulations 1113; traces 27; malicious share 0.115
+2026-12-23 00:05:13 unseen fold 0 done
+2026-12-23 00:32:31 unseen fold 1 done
+2026-12-23 00:41:43 unseen fold 2 done
+2026-12-23 00:50:56 unseen fold 3 done
+2026-12-23 00:59:07 unseen fold 4 done
+2026-12-23 01:07:23 unseen fold 5 done
+2026-12-23 01:16:24 unseen fold 6 done
+2026-12-23 01:25:20 unseen fold 7 done
+2026-12-23 01:33:08 unseen fold 8 done
+2026-12-23 01:38:30 ablation fold 0 done
+2026-12-23 01:44:28 ablation fold 1 done
+2026-12-23 01:50:48 ablation fold 2 done
+2026-12-23 01:56:23 ablation fold 3 done
+2026-12-23 02:01:36 ablation fold 4 done
+2026-12-23 02:07:06 ablation fold 5 done
+2026-12-23 02:11:46 ablation fold 6 done
+2026-12-23 02:16:27 ablation fold 7 done
+2026-12-23 02:21:00 ablation fold 8 done
+2026-12-23 02:23:08 taskb fold 0 done
+2026-12-23 02:25:13 taskb fold 1 done
+2026-12-23 02:26:08 stages ['taskb', 'shifts', 'transfer', 'plain']; windows 103776 (main 96876, mixed 6900); simulations 1113; traces 27; malicious share 0.115
+2026-12-23 02:28:14 taskb fold 2 done
+2026-12-23 02:30:05 taskb fold 3 done
+2026-12-23 02:31:58 taskb fold 4 done
+2026-12-23 02:33:47 taskb fold 5 done
+2026-12-23 02:35:46 taskb fold 6 done
+2026-12-23 02:37:41 taskb fold 7 done
+2026-12-23 02:39:43 taskb fold 8 done
+2026-12-23 02:39:43 speed: train 14 val 4 test 9 traces
+2026-12-23 02:39:48   speed LR (all): {'C': 10} val PR-AUC 0.821
+2026-12-23 02:40:34   speed RF (MANET): {'max_depth': 12, 'min_samples_leaf': 1} val PR-AUC 0.528
+2026-12-23 02:41:03   speed XGB (MANET): {'max_depth': 6, 'learning_rate': 0.05} val PR-AUC 0.532
+2026-12-23 02:41:18   speed MLP (MANET): {'hidden_layer_sizes': (128, 64), 'alpha': 0.0001} val PR-AUC 0.539
+2026-12-23 02:42:33   speed RF (all): {'max_depth': None, 'min_samples_leaf': 5} val PR-AUC 0.891
+2026-12-23 02:43:34   speed XGB (all): {'max_depth': 4, 'learning_rate': 0.05} val PR-AUC 0.896
+2026-12-23 02:43:49   speed MLP (all): {'hidden_layer_sizes': (128, 64), 'alpha': 0.0001} val PR-AUC 0.883
+2026-12-23 02:44:05 speed done
+2026-12-23 02:44:05 density: train 14 val 4 test 9 traces
+2026-12-23 02:44:10   density LR (all): {'C': 10} val PR-AUC 0.807
+2026-12-23 02:44:56   density RF (MANET): {'max_depth': 12, 'min_samples_leaf': 1} val PR-AUC 0.556
+2026-12-23 02:45:24   density XGB (MANET): {'max_depth': 4, 'learning_rate': 0.05} val PR-AUC 0.550
+2026-12-23 02:45:38   density MLP (MANET): {'hidden_layer_sizes': (64,), 'alpha': 0.001} val PR-AUC 0.558
+2026-12-23 02:46:46   density RF (all): {'max_depth': None, 'min_samples_leaf': 1} val PR-AUC 0.882
+2026-12-23 02:47:46   density XGB (all): {'max_depth': 6, 'learning_rate': 0.05} val PR-AUC 0.891
+2026-12-23 02:48:15   density MLP (all): {'hidden_layer_sizes': (64,), 'alpha': 0.0001} val PR-AUC 0.881
+2026-12-23 02:48:25 density done
+2026-12-23 02:48:25 rsu run 1: train 14 val 4 test 9 traces
+2026-12-23 02:48:30   rsu run 1 LR (all): {'C': 1} val PR-AUC 0.808
+2026-12-23 02:48:52   rsu run 1 RF (MANET): {'max_depth': None, 'min_samples_leaf': 1} val PR-AUC 0.558
+2026-12-23 02:49:12   rsu run 1 XGB (MANET): {'max_depth': 6, 'learning_rate': 0.1} val PR-AUC 0.553
+2026-12-23 02:49:20   rsu run 1 MLP (MANET): {'hidden_layer_sizes': (64,), 'alpha': 0.0001} val PR-AUC 0.558
+2026-12-23 02:49:53   rsu run 1 RF (all): {'max_depth': None, 'min_samples_leaf': 5} val PR-AUC 0.876
+2026-12-23 02:50:21   rsu run 1 XGB (all): {'max_depth': 6, 'learning_rate': 0.05} val PR-AUC 0.892
+2026-12-23 02:50:34   rsu run 1 MLP (all): {'hidden_layer_sizes': (64,), 'alpha': 0.001} val PR-AUC 0.876
+2026-12-23 02:50:38 rsu run 1 done
+2026-12-23 02:50:38 rsu run 2: train 14 val 4 test 9 traces
+2026-12-23 02:50:43   rsu run 2 LR (all): {'C': 10} val PR-AUC 0.818
+2026-12-23 02:51:09   rsu run 2 RF (MANET): {'max_depth': 12, 'min_samples_leaf': 1} val PR-AUC 0.522
+2026-12-23 02:51:24   rsu run 2 XGB (MANET): {'max_depth': 4, 'learning_rate': 0.05} val PR-AUC 0.525
+2026-12-23 02:51:33   rsu run 2 MLP (MANET): {'hidden_layer_sizes': (128, 64), 'alpha': 0.001} val PR-AUC 0.525
+2026-12-23 02:52:11   rsu run 2 RF (all): {'max_depth': None, 'min_samples_leaf': 5} val PR-AUC 0.877
+2026-12-23 02:52:40   rsu run 2 XGB (all): {'max_depth': 6, 'learning_rate': 0.05} val PR-AUC 0.891
+2026-12-23 02:52:57   rsu run 2 MLP (all): {'hidden_layer_sizes': (128, 64), 'alpha': 0.0001} val PR-AUC 0.885
+2026-12-23 02:53:07 rsu run 2 done
+2026-12-23 02:53:07 rsu run 3: train 14 val 4 test 9 traces
+2026-12-23 02:53:12   rsu run 3 LR (all): {'C': 10} val PR-AUC 0.863
+2026-12-23 02:53:38   rsu run 3 RF (MANET): {'max_depth': 12, 'min_samples_leaf': 1} val PR-AUC 0.550
+2026-12-23 02:53:53   rsu run 3 XGB (MANET): {'max_depth': 6, 'learning_rate': 0.05} val PR-AUC 0.544
+2026-12-23 02:54:01   rsu run 3 MLP (MANET): {'hidden_layer_sizes': (64,), 'alpha': 0.0001} val PR-AUC 0.561
+2026-12-23 02:54:35   rsu run 3 RF (all): {'max_depth': None, 'min_samples_leaf': 1} val PR-AUC 0.918
+2026-12-23 02:55:07   rsu run 3 XGB (all): {'max_depth': 4, 'learning_rate': 0.05} val PR-AUC 0.926
+2026-12-23 02:55:21   rsu run 3 MLP (all): {'hidden_layer_sizes': (64,), 'alpha': 0.0001} val PR-AUC 0.915
+2026-12-23 02:55:27 rsu run 3 done
+2026-12-23 02:55:27 plain IIM: windows 96876, simulations 1404, groups 36
+2026-12-23 02:55:35   plain->veh LR (all): {'C': 10} val PR-AUC 0.823
+2026-12-23 02:56:39   plain->veh RF (MANET): {'max_depth': None, 'min_samples_leaf': 1} val PR-AUC 0.555
+2026-12-23 02:57:37   plain->veh XGB (MANET): {'max_depth': 4, 'learning_rate': 0.1} val PR-AUC 0.551
+2026-12-23 02:58:03   plain->veh MLP (MANET): {'hidden_layer_sizes': (128, 64), 'alpha': 0.001} val PR-AUC 0.551
+2026-12-23 03:00:08   plain->veh RF (all): {'max_depth': None, 'min_samples_leaf': 5} val PR-AUC 0.901
+2026-12-23 03:01:45   plain->veh XGB (all): {'max_depth': 6, 'learning_rate': 0.05} val PR-AUC 0.916
+2026-12-23 03:02:19   plain->veh MLP (all): {'hidden_layer_sizes': (128, 64), 'alpha': 0.0001} val PR-AUC 0.900
+2026-12-23 03:03:05 plain->veh done
+2026-12-23 03:03:13   veh->plain LR (all): {'C': 10} val PR-AUC 0.806
+2026-12-23 03:04:33   veh->plain RF (MANET): {'max_depth': 12, 'min_samples_leaf': 1} val PR-AUC 0.539
+2026-12-23 03:05:26   veh->plain XGB (MANET): {'max_depth': 4, 'learning_rate': 0.05} val PR-AUC 0.539
+2026-12-23 03:05:52   veh->plain MLP (MANET): {'hidden_layer_sizes': (128, 64), 'alpha': 0.001} val PR-AUC 0.542
+2026-12-23 03:08:10   veh->plain RF (all): {'max_depth': None, 'min_samples_leaf': 5} val PR-AUC 0.882
+2026-12-23 03:10:01   veh->plain XGB (all): {'max_depth': 6, 'learning_rate': 0.05} val PR-AUC 0.892
+2026-12-23 03:10:27   veh->plain MLP (all): {'hidden_layer_sizes': (64,), 'alpha': 0.0001} val PR-AUC 0.883
+2026-12-23 03:10:41 veh->plain done
+2026-12-23 03:10:50   plain fold 0 LR (all): {'C': 10} val PR-AUC 0.795
+2026-12-23 03:12:05   plain fold 0 RF (MANET): {'max_depth': None, 'min_samples_leaf': 5} val PR-AUC 0.566
+2026-12-23 03:13:05   plain fold 0 XGB (MANET): {'max_depth': 4, 'learning_rate': 0.1} val PR-AUC 0.559
+2026-12-23 03:13:27   plain fold 0 MLP (MANET): {'hidden_layer_sizes': (128, 64), 'alpha': 0.001} val PR-AUC 0.556
+2026-12-23 03:15:35   plain fold 0 RF (all): {'max_depth': None, 'min_samples_leaf': 1} val PR-AUC 0.890
+2026-12-23 03:17:30   plain fold 0 XGB (all): {'max_depth': 6, 'learning_rate': 0.05} val PR-AUC 0.897
+2026-12-23 03:18:04   plain fold 0 MLP (all): {'hidden_layer_sizes': (64,), 'alpha': 0.0001} val PR-AUC 0.891
+2026-12-23 03:18:21 plain fold 0 done
+2026-12-23 03:18:28   plain fold 1 LR (all): {'C': 10} val PR-AUC 0.819
+2026-12-23 03:19:34   plain fold 1 RF (MANET): {'max_depth': 12, 'min_samples_leaf': 5} val PR-AUC 0.545
+2026-12-23 03:20:15   plain fold 1 XGB (MANET): {'max_depth': 6, 'learning_rate': 0.05} val PR-AUC 0.551
+2026-12-23 03:20:33   plain fold 1 MLP (MANET): {'hidden_layer_sizes': (64,), 'alpha': 0.001} val PR-AUC 0.540
+2026-12-23 03:22:13   plain fold 1 RF (all): {'max_depth': 12, 'min_samples_leaf': 1} val PR-AUC 0.904
+2026-12-23 03:23:17   plain fold 1 XGB (all): {'max_depth': 6, 'learning_rate': 0.05} val PR-AUC 0.912
+2026-12-23 03:23:43   plain fold 1 MLP (all): {'hidden_layer_sizes': (128, 64), 'alpha': 0.001} val PR-AUC 0.904
+2026-12-23 03:24:14 plain fold 1 done
+2026-12-23 03:24:21   plain fold 2 LR (all): {'C': 10} val PR-AUC 0.799
+2026-12-23 03:25:30   plain fold 2 RF (MANET): {'max_depth': None, 'min_samples_leaf': 1} val PR-AUC 0.555
+2026-12-23 03:26:26   plain fold 2 XGB (MANET): {'max_depth': 4, 'learning_rate': 0.05} val PR-AUC 0.547
+2026-12-23 03:26:47   plain fold 2 MLP (MANET): {'hidden_layer_sizes': (128, 64), 'alpha': 0.001} val PR-AUC 0.538
+2026-12-23 03:28:35   plain fold 2 RF (all): {'max_depth': None, 'min_samples_leaf': 1} val PR-AUC 0.902
+2026-12-23 03:30:09   plain fold 2 XGB (all): {'max_depth': 6, 'learning_rate': 0.1} val PR-AUC 0.903
+2026-12-23 03:30:53   plain fold 2 MLP (all): {'hidden_layer_sizes': (128, 64), 'alpha': 0.0001} val PR-AUC 0.886
+2026-12-23 03:31:28 plain fold 2 done
+2026-12-23 03:31:36   plain fold 3 LR (all): {'C': 10} val PR-AUC 0.809
+2026-12-23 03:32:45   plain fold 3 RF (MANET): {'max_depth': None, 'min_samples_leaf': 5} val PR-AUC 0.552
+2026-12-23 03:33:40   plain fold 3 XGB (MANET): {'max_depth': 6, 'learning_rate': 0.05} val PR-AUC 0.541
+2026-12-23 03:34:11   plain fold 3 MLP (MANET): {'hidden_layer_sizes': (128, 64), 'alpha': 0.001} val PR-AUC 0.517
+2026-12-23 03:36:19   plain fold 3 RF (all): {'max_depth': None, 'min_samples_leaf': 5} val PR-AUC 0.892
+2026-12-23 03:37:52   plain fold 3 XGB (all): {'max_depth': 6, 'learning_rate': 0.1} val PR-AUC 0.902
+2026-12-23 03:38:33   plain fold 3 MLP (all): {'hidden_layer_sizes': (128, 64), 'alpha': 0.0001} val PR-AUC 0.891
+2026-12-23 03:39:02 plain fold 3 done
+2026-12-23 03:39:11   plain fold 4 LR (all): {'C': 10} val PR-AUC 0.836
+2026-12-23 03:40:22   plain fold 4 RF (MANET): {'max_depth': 12, 'min_samples_leaf': 1} val PR-AUC 0.555
+2026-12-23 03:41:03   plain fold 4 XGB (MANET): {'max_depth': 4, 'learning_rate': 0.05} val PR-AUC 0.547
+2026-12-23 03:41:19   plain fold 4 MLP (MANET): {'hidden_layer_sizes': (64,), 'alpha': 0.0001} val PR-AUC 0.562
+2026-12-23 03:43:06   plain fold 4 RF (all): {'max_depth': None, 'min_samples_leaf': 5} val PR-AUC 0.907
+2026-12-23 03:44:39   plain fold 4 XGB (all): {'max_depth': 6, 'learning_rate': 0.1} val PR-AUC 0.917
+2026-12-23 03:45:17   plain fold 4 MLP (all): {'hidden_layer_sizes': (64,), 'alpha': 0.0001} val PR-AUC 0.909
+2026-12-23 03:45:32 plain fold 4 done
+2026-12-23 03:45:40   plain fold 5 LR (all): {'C': 10} val PR-AUC 0.800
+2026-12-23 03:46:49   plain fold 5 RF (MANET): {'max_depth': None, 'min_samples_leaf': 1} val PR-AUC 0.578
+2026-12-23 03:47:46   plain fold 5 XGB (MANET): {'max_depth': 6, 'learning_rate': 0.1} val PR-AUC 0.553
+2026-12-23 03:48:11   plain fold 5 MLP (MANET): {'hidden_layer_sizes': (128, 64), 'alpha': 0.001} val PR-AUC 0.575
+2026-12-23 03:50:06   plain fold 5 RF (all): {'max_depth': None, 'min_samples_leaf': 1} val PR-AUC 0.888
+2026-12-23 03:51:34   plain fold 5 XGB (all): {'max_depth': 6, 'learning_rate': 0.1} val PR-AUC 0.896
+2026-12-23 03:52:18   plain fold 5 MLP (all): {'hidden_layer_sizes': (128, 64), 'alpha': 0.001} val PR-AUC 0.891
+2026-12-23 03:52:55 plain fold 5 done
+2026-12-23 03:53:03   plain fold 6 LR (all): {'C': 10} val PR-AUC 0.846
+2026-12-23 03:54:14   plain fold 6 RF (MANET): {'max_depth': None, 'min_samples_leaf': 1} val PR-AUC 0.565
+2026-12-23 03:55:06   plain fold 6 XGB (MANET): {'max_depth': 6, 'learning_rate': 0.05} val PR-AUC 0.552
+2026-12-23 03:55:31   plain fold 6 MLP (MANET): {'hidden_layer_sizes': (128, 64), 'alpha': 0.001} val PR-AUC 0.568
+2026-12-23 03:57:34   plain fold 6 RF (all): {'max_depth': None, 'min_samples_leaf': 1} val PR-AUC 0.914
+2026-12-23 03:59:04   plain fold 6 XGB (all): {'max_depth': 6, 'learning_rate': 0.05} val PR-AUC 0.931
+2026-12-23 03:59:35   plain fold 6 MLP (all): {'hidden_layer_sizes': (64,), 'alpha': 0.001} val PR-AUC 0.926
+2026-12-23 03:59:54 plain fold 6 done
+2026-12-23 04:00:01   plain fold 7 LR (all): {'C': 10} val PR-AUC 0.783
+2026-12-23 04:01:06   plain fold 7 RF (MANET): {'max_depth': 12, 'min_samples_leaf': 1} val PR-AUC 0.534
+2026-12-23 04:01:47   plain fold 7 XGB (MANET): {'max_depth': 4, 'learning_rate': 0.05} val PR-AUC 0.530
+2026-12-23 04:02:06   plain fold 7 MLP (MANET): {'hidden_layer_sizes': (128, 64), 'alpha': 0.001} val PR-AUC 0.529
+2026-12-23 04:04:08   plain fold 7 RF (all): {'max_depth': None, 'min_samples_leaf': 1} val PR-AUC 0.858
+2026-12-23 04:05:34   plain fold 7 XGB (all): {'max_depth': 6, 'learning_rate': 0.1} val PR-AUC 0.868
+2026-12-23 04:06:09   plain fold 7 MLP (all): {'hidden_layer_sizes': (128, 64), 'alpha': 0.0001} val PR-AUC 0.868
+2026-12-23 04:06:42 plain fold 7 done
+2026-12-23 04:06:50   plain fold 8 LR (all): {'C': 10} val PR-AUC 0.797
+2026-12-23 04:07:55   plain fold 8 RF (MANET): {'max_depth': 12, 'min_samples_leaf': 1} val PR-AUC 0.478
+2026-12-23 04:08:34   plain fold 8 XGB (MANET): {'max_depth': 6, 'learning_rate': 0.1} val PR-AUC 0.477
+2026-12-23 04:08:51   plain fold 8 MLP (MANET): {'hidden_layer_sizes': (128, 64), 'alpha': 0.0001} val PR-AUC 0.471
+2026-12-23 04:10:40   plain fold 8 RF (all): {'max_depth': None, 'min_samples_leaf': 5} val PR-AUC 0.871
+2026-12-23 04:12:06   plain fold 8 XGB (all): {'max_depth': 6, 'learning_rate': 0.1} val PR-AUC 0.878
+2026-12-23 04:12:34   plain fold 8 MLP (all): {'hidden_layer_sizes': (64,), 'alpha': 0.0001} val PR-AUC 0.870
+2026-12-23 04:12:46 plain fold 8 done
+2026-12-23 04:12:46 STAGES DONE taskb shifts transfer plain
